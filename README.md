@@ -1,3 +1,21 @@
+较原版提供了可在 Windows 下直接运行的自依赖封装版本：
+
+```
+XianyuAutoReply_Portable.zip
+|
+| -- resources
+| -- XianyuAutoReply.exe
+```
+
+解压后，在命令行中运行：
+
+```
+XianyuAutoReply.exe server
+```
+
+即可启动，<http://127.0.0.1:9000> 运行。
+***
+
 # 闲鱼自动回复系统
 
 基于 FastAPI + React + MySQL + Redis + Playwright 的闲鱼多账号自动化系统。
